@@ -1,19 +1,15 @@
-##Odin Recipies
+# Odin Recipes
 
-##About Project
+## Introduction
 
-Odin recipes is a basic recipe website built as a part of [The Odin Project](https://www.theodinproject.com/) foundation course.
-It has a homepage that links to 3 recipe pages.Each page include an image of the dish,a description,list of ingredients and step-by-step instructions.
+Odin Recipes is a basic recipe website built as part of [The Odin Project](https://www.theodinproject.com/) Foundations course. It has a home page that links to three recipe pages. Each recipe page includes an image of the dish, a description, a list of ingredients and step-by-step instructions.
 
-The project uses only HTML.
+The project uses only HTML, so the focus is on structure rather than styling.
 
-##Skills Demonstrated
--Creating a valid HTML boilerplate
--Organize files and directories in a project
--Create ordered and unordered lists
--Add images 
--Link between pages
+## Skills Demonstrated
 
-
-
-
+- Write a valid HTML boilerplate
+- Organize files and directories in a project
+- Create ordered and unordered lists
+- Add images with descriptive alt text
+- Link between pages 
