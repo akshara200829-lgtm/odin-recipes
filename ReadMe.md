@@ -13,3 +13,6 @@ The project uses only HTML, so the focus is on structure rather than styling.
 - Create ordered and unordered lists
 - Add images with descriptive alt text
 - Link between pages 
+
+## Live Site
+https://akshara200829-lgtm.github.io/odin-recipes/
